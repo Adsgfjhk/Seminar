@@ -36,5 +36,4 @@
 
 ---
 <div align="center">
-  <small><i>Last updated: 2026-09-15 | Generated for Seminar Course</i></small>
 </div>
