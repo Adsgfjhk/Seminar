@@ -1,9 +1,9 @@
 # 演講筆記 - 3
 
-**日期:** `2026/09/29`  
-**講者:** 蕭育仁 (Yu-Jen Hsiao)  
-**題目:**  微型氣體感測器產品設計開發 (Micro Gas Sensor Product Design and Development)
-
+## 演講資訊
+* **日期：** `2026/09/29`
+* **講者：** 蕭育仁
+* **題目：** 微型氣體感測器產品設計開發 (Micro Gas Sensor Product Design and Development)
 ---
 
 ## 1. 氣體感測器概述與市場背景
